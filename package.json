@@ -1,0 +1,13 @@
+{
+  "name": "@shelf-widgets/felix-status",
+  "version": "1.0.0",
+  "description": "URL health monitor with status indicator",
+  "main": "src/index.jsx",
+  "files": ["src"],
+  "keywords": ["shelf", "shelf-widget", "felix-status"],
+  "author": "Ben Eubank",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
